@@ -1,6 +1,6 @@
 {
-  "versao": "10.0.5",
+  "versao": "10.0.6",
   "obrigatoria": true,
-  "url_instalador": "https://github.com/Joabeflix/atualizacoes_agendamento_capecas/releases/download/v10.0.5/Instalador.Agendamento.de.Carga.Capecas.exe",
+  "url_instalador": "https://github.com/Joabeflix/atualizacoes_agendamento_capecas/releases/download/v10.0.6/Instalador.Agendamento.de.Carga.Capecas.exe",
   "mensagem": "Adicionado tela nova p/ fazer entrada de nfs Caprini / Capeças (alem da regra p/ evitar erros na hora de confirmar as nfs /// Ajustes na tela ROTINAS WINTHOR -> Melhor visualização dos dados / filtro por coluna adicionado"
 }
