@@ -1,6 +1,6 @@
 {
-  "versao": "10.0.9",
+  "versao": "10.1.1",
   "obrigatoria": true,
-  "url_instalador": "https://github.com/Joabeflix/atualizacoes_agendamento_capecas/releases/download/v10.0.9/Instalador.Atlas.Hub.Capecas.exe",
+  "url_instalador": "https://github.com/Joabeflix/atualizacoes_agendamento_capecas/releases/download/v10.1.1/Instalador.Atlas.Hub.Capecas.exe",
   "mensagem": "Alterações na logo e no nome do sistema --- Ajuste em alguns bugs --- Add filtro na tela de entrada notas Capeças/Caprini"
 }
