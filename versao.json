@@ -1,6 +1,6 @@
 {
-  "versao": "10.9.9",
+  "versao": "11.0.0",
   "obrigatoria": true,
-  "url_instalador": "https://github.com/Joabeflix/atualizacoes_agendamento_capecas/releases/download/10.9.9/Instalador.Atlas.Hub.Capecas.exe",
+  "url_instalador": "https://github.com/Joabeflix/atualizacoes_agendamento_capecas/releases/download/v11.0.0/Instalador.Atlas.Hub.Capecas.exe",
   "mensagem": "ADICIONADO UM MONITOR PARA USAR NA LOGISTICA"
 }
